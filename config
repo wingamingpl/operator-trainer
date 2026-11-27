@@ -1,0 +1,46 @@
+# Operator Trainer remote settings (works in 1.1.5 and newer)
+# To turn a setting on, remove the # at the start of its line and edit the value.
+# To turn it off again, put the # back. Changes reach players within about 2 minutes.
+
+latest-version=1.1.5
+supported-game=0.09.5
+# download-url=https://www.nexusmods.com/operator/mods/YOUR-MOD-ID
+
+
+# ---- Turn the whole mod off for everyone ----
+# disabled=1
+# disabled-message=Operator Trainer is temporarily disabled while we check the latest game update. It will be back soon.
+
+
+# ---- Ban players (Steam ID 64, comma separated) ----
+# blocked-players=76561190000000000,76561190000000001
+
+
+# ---- Turn single options off for everyone ----
+# disable-features=InfiniteAmmo,FreezeAi
+
+
+# ---- Switch off specific builds (fingerprints, comma separated) ----
+# blocked-hashes=0000000000000000000000000000000000000000000000000000000000000000
+
+
+# ---- Friends-only lobbies: 0 = only the host can use the mod there ----
+# friends-lobbies=0
+
+
+# ---- Lower the slider limits ----
+# max-speed=3
+# max-jump=3
+# max-damage=5
+# max-firerate=3
+
+
+# ---- Menu ----
+# motd=Thanks for using Operator Trainer!
+# accent=#c83a3a
+
+
+# ---- Who sees the announcement ----
+# announcement-until=2026-12-31
+# announcement-versions=1.1.5
+# announcement-loaders=MelonLoader
