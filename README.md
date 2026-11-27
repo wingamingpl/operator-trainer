@@ -13,7 +13,7 @@ Operator Trainer 1.1.5 and newer read these small text files when the game start
 | `min-version` | The oldest version that still works. Older versions ask you to update. |
 | `allowed-hashes` | Fingerprints of the official builds. Edited or re-uploaded copies don't work. |
 | `update-reason` | Shown in the menu when an update is required. |
-| `announcement` | A message that pops up once when you load into a map. |
+| `announcement` | A message that pops up when you load into your first map after starting the game. |
 | `whats-new` | The "What's new" section of the menu's News page. |
 | `known-issues` | The "Known issues" section of the News page. |
 | `config` | Settings such as update notices and options that are temporarily unavailable. |
