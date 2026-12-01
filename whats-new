@@ -1,7 +1,9 @@
-1.1.5
-- Fixed big FPS drops with many AI.
-- Friends-only lobbies work again when you're not the host.
-- Infinite Ammo no longer makes guns jam.
-- New News page and announcements.
-- Locked screens now match your theme and explain why.
-- Theme selector and Tactical theme look fixed.
+1.2.0
+- Fixed FPS drops with Unlock All Clothing & Operations.
+- Fixed lag from No Recoil, No Spread and No Weapon Sway.
+- Instant Reload is now Fast Reload and actually works.
+- New: AI spawner, targeted AI, passive AI and timed waves.
+- New: photo mode, hide everything, session stats and crosshair colours.
+- New: 10 named saved positions per map, teleport to teammate and map marker.
+- New: ESP boxes, snap lines, objectives and dropped weapons.
+- New: menu size, quick bar, settings code and Copy Log to Desktop.
