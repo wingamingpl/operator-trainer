@@ -1,9 +1,8 @@
-1.2.0
-- Fixed FPS drops with Unlock All Clothing & Operations.
-- Fixed lag from No Recoil, No Spread and No Weapon Sway.
-- Instant Reload is now Fast Reload and actually works.
-- New: AI spawner, targeted AI, passive AI and timed waves.
-- New: photo mode, hide everything, session stats and crosshair colours.
-- New: 10 named saved positions per map, teleport to teammate and map marker.
-- New: ESP boxes, snap lines, objectives and dropped weapons.
-- New: menu size, quick bar, settings code and Copy Log to Desktop.
+1.2.5
+- Fixed: a selected option that is off shows its [OFF] again.
+- Better FPS with ESP, the compass and AI options on.
+- New HUD: hit marker, damage numbers, tracers, kill feed, radar, ammo counter, rangefinder, waypoint and accuracy stats.
+- New: Teleport Back, Teleport to Objective and a Teleport List.
+- New AI: spawner modes, shooting range, Kill AI Nearby and slow-motion AI.
+- New: Survival wave controls, Collect All Intel, Auto Reload and No Flashbang Effect.
+- New: FPS Limit, View Distance, screenshots, Undo Last Change and Turn Everything Off.
