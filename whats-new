@@ -1,8 +1,9 @@
-1.2.5
-- Fixed: a selected option that is off shows its [OFF] again.
-- Better FPS with ESP, the compass and AI options on.
-- New HUD: hit marker, damage numbers, tracers, kill feed, radar, ammo counter, rangefinder, waypoint and accuracy stats.
-- New: Teleport Back, Teleport to Objective and a Teleport List.
-- New AI: spawner modes, shooting range, Kill AI Nearby and slow-motion AI.
-- New: Survival wave controls, Collect All Intel, Auto Reload and No Flashbang Effect.
-- New: FPS Limit, View Distance, screenshots, Undo Last Change and Turn Everything Off.
+2.0.0 
+- Operator Trainer is now called TAC-OS and works with OPERATOR v10.
+- Every option is off in PvP modes.
+- Replays: bookmarks, How I Died, highlight reel and heatmap.
+- Vehicles: spawn, bring, flip, speed, grip and time trials.
+- Air support: unlimited strikes, repeat last strike and a strike ring.
+- Grapple, zipline, parachute drop, bounce pads and a checkpoint key.
+- New drills and the modes Time Attack, Score Attack, Shrinking Zone and Chaos Mode.
+- New menu with mouse, 3 themes and 5 languages.

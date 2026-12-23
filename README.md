@@ -1,12 +1,12 @@
-# Operator Trainer
+# TAC-OS Operator Trainer
 
-This repository holds the online settings for **Operator Trainer**, an in-game mod menu for OPERATOR made by **WindowsExpert**.
+This repository holds the online settings for **TAC-OS**, an unofficial in-game mod menu for OPERATOR made by **WindowsExpert**. Up to version 1.2.5 it was called Operator Trainer.
 
 **Download the mod on Nexus Mods only.** This repository doesn't contain the mod itself.
 
 ## What these files are for
 
-Operator Trainer 1.1.5 and newer read these small text files when the game starts and every few minutes:
+Version 1.1.5 and newer read these small text files when the game starts and every few minutes:
 
 | File | What it does |
 |---|---|
@@ -17,14 +17,19 @@ Operator Trainer 1.1.5 and newer read these small text files when the game start
 | `whats-new` | The "What's new" section of the menu's News page. |
 | `known-issues` | The "Known issues" section of the News page. |
 | `config` | Settings such as update notices and options that are temporarily unavailable. |
+| `signatures` | Proves that the files above are really from me. 2.0.0 and newer stay locked without it. |
 
 ## Privacy
 
-The mod only **downloads** these files. It doesn't upload anything, and it doesn't send your Steam ID or any other personal data anywhere.
+The mod only **downloads** the files in this repository.
+
+Version 2.0.0 and newer can also send me data: performance stats (on by default, you can turn them off in **Settings > Help & Bugs > Send Performance Stats**), and bug reports, votes and ratings when you press the button. Your Steam name and Steam ID are not added to them. The [Privacy Policy](PRIVACY.md) says exactly what is sent and how long it is kept.
+
+Version 1.2.5 and older don't send anything.
 
 ## Terms of use
 
-Operator Trainer is made by WindowsExpert. All rights reserved.
+TAC-OS is made by WindowsExpert. All rights reserved. For 2.0.0 and newer, the full [Terms of Use](TERMS.md) apply. The most important points:
 
 - Don't modify the mod, decompile it to change it, or remove or bypass its safety checks.
 - Don't re-upload or redistribute it, original or modified.
