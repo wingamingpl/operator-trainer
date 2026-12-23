@@ -1,0 +1,132 @@
+# TAC-OS Privacy Policy
+
+Last updated: 22 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
+
+TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one person, WindowsExpert ("I", "me"), who decides what data the mod sends and why. The mod is not made or endorsed by Vector Interactive.
+
+## Short version
+
+- The mod has no accounts, no ads and no tracking for advertising. I don't sell data.
+- **Performance stats** are on by default. You can turn them off in **Settings > Help & Bugs > Send Performance Stats**.
+- **Bug reports**, **votes** and **ratings** are only sent when you press the button.
+- The mod doesn't add your name, email, Steam name or Steam ID to anything it sends to me.
+- Like every internet connection, a request shows your IP address to the server that receives it. Below you can read what happens to it.
+
+## What the mod sends to me
+
+### Performance stats (on by default)
+
+While the game is running, the mod sends one report every 15 minutes, if you spent at least one minute of that time in a map. Before the first report, the mod shows a message that stats are on and where to turn them off.
+
+A report has:
+
+- average FPS, lowest FPS, seconds measured and seconds under 30 FPS
+- the map, and whether you were the host or a client
+- mod version and edition, mod loader and game version
+- which mod options are on
+- graphics card, processor, amount of memory and screen size
+- a random id. It is new every time the game starts. You can also make a new one with **New Stats ID**
+
+**Why:** to find options that slow the game down.
+
+### Bug reports (only when you send one)
+
+A report is sent when you press **Send Bug Report**, or when you use Ctrl+B to report an option as broken. You can switch both off with **Allow Bug Reports**.
+
+A report has:
+
+- mod version, build date and edition, mod loader, game version and Unity version
+- the map, whether you were the host or a client, and how many minutes the game was running
+- menu theme and language
+- which mod options are on, and the option you reported, if you reported one
+- the last 60 lines of the mod loader's log
+
+Before sending, the mod removes your Windows user name, PC name, user folder, Steam IDs and IP addresses from the log lines. **The log is also written to by the mod loader and by your other mods.** They could write something personal that the mod doesn't recognise, such as a player name. If you're not sure, read the log first (**Settings > Copy Log to Desktop**), or post on the Nexus Bugs tab instead.
+
+**Why:** to find and fix bugs.
+
+### Votes and ratings (only when you send one)
+
+These have the mod version, the question and your answer.
+
+**Why:** to decide what to work on next.
+
+## Your IP address
+
+Reports go to a small server program I run on Cloudflare. It uses your IP address only to stop spam and fake reports:
+
+| Sent | What is kept | How long |
+|---|---|---|
+| Bug report | your IP address | 5 minutes |
+| Performance stats | a shortened hash (scrambled code) made from your IP address and the date | up to about 3 days |
+| Vote or rating | the same kind of hash | 24 hours |
+
+Your IP address and the hash are not passed on to Discord. I don't use them to find out who you are.
+
+## Where the data goes and how long it stays
+
+- **Performance stats** are stored in a Cloudflare database for up to about 3 days. Once an hour, a summary and a list of the reports from that hour are posted to a private Discord channel.
+- **Bug reports** are posted to the private Discord channel. They are not stored on Cloudflare.
+- **Votes and ratings** are posted to the private Discord channel. Cloudflare keeps the totals, without IP addresses, until 180 days after the last vote for that answer.
+- **Messages in Discord** stay until I delete them. I delete them when I no longer need them to fix bugs or improve the mod.
+
+Only I, and people who help me develop the mod, can see the Discord channel.
+
+## Other services
+
+These companies handle data under their own privacy policies. Their servers can be outside your country, including in the United States.
+
+- **Cloudflare** receives and stores the reports: https://www.cloudflare.com/privacypolicy/
+- **Discord** is where I read them: https://discord.com/privacy
+- **GitHub**: when the game starts, and every few minutes after, the mod downloads small text files from GitHub (the oldest version that still works, the list of official builds, news and settings). The mod sends no information about you with this, but GitHub sees your IP address: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+- **Steam**: the lobby features below use Steam: https://store.steampowered.com/privacy_agreement/
+- **Nexus Mods**: links in the menu open the mod's page in your browser: https://help.nexusmods.com/article/20-privacy-policy
+
+## What other players in your lobby can get
+
+Some lobby features share data with the other players through the Steam lobby. Steam can also show it to people who can find the lobby. It is not sent to me.
+
+- the waypoint you place, if **Share My Waypoint** is on (it is on by default)
+- if you're the host: your welcome message, host notes, blocked categories and co-op challenge
+- if you're the host and move your teammates: the place on the map they are moved to
+- if you're the host and kick someone with a reason: the reason and that player's Steam ID
+
+## What stays on your PC
+
+The mod saves files in the game folder, in "Operator Trainer" folders in your Documents, Pictures and local app data, and on your desktop when you copy a log or settings code there. They hold your settings, statistics, screenshots, reports and notes. If you use them, the ban list, mute list, whitelist and player notes also hold the names or Steam IDs of other players. The mod doesn't send these files to me. You can delete them at any time.
+
+The mod reads your PC name, Windows user name and Windows machine id to make a code that shows its saved version check belongs to this PC. The code can't be turned back into those names. It stays on your PC.
+
+If you copy a log, crash files or a settings code and share it yourself, check it first. These copies can have your user name in them, and are not cleaned like a bug report.
+
+## Testers and blocked players
+
+The settings file on GitHub can have the Steam IDs of testers and of players who are blocked from using the mod. **That file is public.** I only add a tester's Steam ID after they agree. The mod compares the list with your Steam ID on your own PC. It doesn't send your Steam ID to me.
+
+## Legal reasons for using the data
+
+If the GDPR or a similar law applies to you, my legal reasons are:
+
+- **Bug reports, votes and ratings:** your consent, which you give by pressing the button.
+- **Performance stats:** my legitimate interest in finding performance problems. You can object at any time by turning the stats off.
+- **IP address checks and the blocked players list:** my legitimate interest in stopping spam and abuse.
+
+## Your rights
+
+Depending on where you live, you can ask to see, correct or delete your data, ask for a copy, limit or object to its use, and take back your consent. You can also complain to the data protection authority in your country.
+
+Reports don't say who you are, so I usually can't tell which ones are yours. To help me find a bug report, tell me the date, time and time zone, the mod version and the map.
+
+You don't have to send anything. The mod works the same with stats and bug reports off.
+
+## Children
+
+The mod is not meant for children, and I don't knowingly collect their data. If you think a child sent something personal, contact me and I'll delete it.
+
+## Changes
+
+If this policy changes, I'll change the date at the top. If the mod starts to send something new, I'll say so in the changelog before you update.
+
+## Contact
+
+Send a private message to the uploader of the mod on Nexus Mods: https://www.nexusmods.com/operator/mods/263
