@@ -1,6 +1,6 @@
 # TAC-OS Privacy Policy
 
-Last updated: 22 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
+Last updated: 24 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
 
 TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one person, WindowsExpert ("I", "me"), who decides what data the mod sends and why. The mod is not made or endorsed by Vector Interactive.
 
@@ -27,7 +27,7 @@ A report has:
 - graphics card, processor, amount of memory and screen size
 - a random id. It is new every time the game starts. You can also make a new one with **New Stats ID**
 
-**Why:** to find options that slow the game down.
+**Why:** to find options that slow the game down, and to see which maps, options and versions are used most.
 
 ### Bug reports (only when you send one)
 
@@ -66,6 +66,7 @@ Your IP address and the hash are not passed on to Discord. I don't use them to f
 ## Where the data goes and how long it stays
 
 - **Performance stats** are stored in a Cloudflare database for up to about 3 days. Once an hour, a summary and a list of the reports from that hour are posted to a private Discord channel.
+- **Daily totals** are made from the performance stats, for example how many game sessions there were and how long each map was played. They have no random ids and no IP hashes. Cloudflare keeps them until I delete them, and daily, weekly and monthly summaries are posted to the private Discord channel. The number of bug reports, votes and ratings per day is counted too.
 - **Bug reports** are posted to the private Discord channel. They are not stored on Cloudflare.
 - **Votes and ratings** are posted to the private Discord channel. Cloudflare keeps the totals, without IP addresses, until 180 days after the last vote for that answer.
 - **Messages in Discord** stay until I delete them. I delete them when I no longer need them to fix bugs or improve the mod.
