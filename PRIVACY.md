@@ -1,6 +1,6 @@
 # TAC-OS Privacy Policy
 
-Last updated: 24 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
+Last updated: 25 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
 
 TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one person, WindowsExpert ("I", "me"), who decides what data the mod sends and why. The mod is not made or endorsed by Vector Interactive.
 
@@ -47,7 +47,7 @@ Before sending, the mod removes your Windows user name, PC name, user folder, St
 
 ### Votes and ratings (only when you send one)
 
-These have the mod version, the question and your answer.
+These have the mod version, the question and your answer or answers. From version 2.0.5 a poll can also open as a small window when a map loads. Nothing is sent until you press **Vote** in it, and **Dismiss** closes it without sending anything.
 
 **Why:** to decide what to work on next.
 
@@ -59,7 +59,7 @@ Reports go to a small server program I run on Cloudflare. It uses your IP addres
 |---|---|---|
 | Bug report | your IP address | 5 minutes |
 | Performance stats | a shortened hash (scrambled code) made from your IP address and the date | up to about 3 days |
-| Vote or rating | the same kind of hash | 24 hours |
+| Vote or rating | the same kind of hash | about 24 hours |
 
 Your IP address and the hash are not passed on to Discord. I don't use them to find out who you are.
 
@@ -68,7 +68,8 @@ Your IP address and the hash are not passed on to Discord. I don't use them to f
 - **Performance stats** are stored in a Cloudflare database for up to about 3 days. Once an hour, a summary and a list of the reports from that hour are posted to a private Discord channel.
 - **Daily totals** are made from the performance stats, for example how many game sessions there were and how long each map was played. They have no random ids and no IP hashes. Cloudflare keeps them until I delete them, and daily, weekly and monthly summaries are posted to the private Discord channel. The number of bug reports, votes and ratings per day is counted too.
 - **Bug reports** are posted to the private Discord channel. They are not stored on Cloudflare.
-- **Votes and ratings** are posted to the private Discord channel. Cloudflare keeps the totals, without IP addresses, until 180 days after the last vote for that answer.
+- **Votes** are added to the totals of the poll. Cloudflare keeps only the totals, without IP addresses, until 180 days after the last vote in that poll. The totals are posted to the private Discord channel, and the mod shows them to you after you vote.
+- **Ratings** are posted to the private Discord channel. Cloudflare keeps the totals, without IP addresses, until 180 days after the last rating with that number of stars.
 - **Messages in Discord** stay until I delete them. I delete them when I no longer need them to fix bugs or improve the mod.
 
 Only I, and people who help me develop the mod, can see the Discord channel.
