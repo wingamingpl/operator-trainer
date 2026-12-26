@@ -1,7 +1,9 @@
 latest-version=2.0.5
 download-url=https://www.nexusmods.com/operator/mods/263
 supported-game=0.10.0
+preview-testers=b870ef1dbb3ba6809ccdd037bd50ca6f,a14eca22b40e07ff5812ff39fa46332a,e86cab10964f270eb70cc857e903f82d,b7a4afc31ca4a23a7232ea5605c8b9d9
 default-theme=Tactical
 event=christmas
 bug-relay=https://operator-trainer-bugs.win-gaming-pl.workers.dev
 announcement-once=1
+saved=2026-12-26T16:49:48Z
