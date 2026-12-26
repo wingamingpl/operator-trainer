@@ -1,9 +1,9 @@
-2.0.0 
-- Operator Trainer is now called TAC-OS and works with OPERATOR v10.
-- Every option is off in PvP modes.
-- Replays: bookmarks, How I Died, highlight reel and heatmap.
-- Vehicles: spawn, bring, flip, speed, grip and time trials.
-- Air support: unlimited strikes, repeat last strike and a strike ring.
-- Grapple, zipline, parachute drop, bounce pads and a checkpoint key.
-- New drills and the modes Time Attack, Score Attack, Shrinking Zone and Chaos Mode.
-- New menu with mouse, 3 themes and 5 languages.
+2.0.5
+- Unlock All, Infinite Ammo, Fast Reload, Refill All Pouches, Instant Medical Items and No Pain Screen Effect work again on v10.
+- Clicking in the menu no longer fires your gun.
+- Player: ghost mode, dash, wall climbing and loadout slots.
+- Guns: burst size, ammo types, shot trails and cluster grenades.
+- Bots: squads, morale, reinforcements, spawn zones and skill per type.
+- Training: 6 new drills, your own range and 7 new game modes.
+- ESP costs less FPS, and dead bots and dropped guns can be cleaned up.
+- Safe start: options are turned off when the game doesn't start twice in a row.
