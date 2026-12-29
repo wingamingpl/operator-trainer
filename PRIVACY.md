@@ -1,6 +1,6 @@
 # TAC-OS Privacy Policy
 
-Last updated: 25 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
+Last updated: 29 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
 
 TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one person, WindowsExpert ("I", "me"), who decides what data the mod sends and why. The mod is not made or endorsed by Vector Interactive.
 
@@ -8,6 +8,7 @@ TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one per
 
 - The mod has no accounts, no ads and no tracking for advertising. I don't sell data.
 - **Performance stats** are on by default. You can turn them off in **Settings > Help & Bugs > Send Performance Stats**.
+- From version 2.1.0, **Settings > Security & Privacy > What the Mod Sends** has a switch for each thing the mod may send, a counter of what was sent, and **Delete My Reports**.
 - **Bug reports**, **votes** and **ratings** are only sent when you press the button.
 - The mod doesn't add your name, email, Steam name or Steam ID to anything it sends to me.
 - Like every internet connection, a request shows your IP address to the server that receives it. Below you can read what happens to it.
@@ -24,7 +25,7 @@ A report has:
 - the map, and whether you were the host or a client
 - mod version and edition, mod loader and game version
 - which mod options are on
-- graphics card, processor, amount of memory and screen size
+- graphics card, processor, amount of memory and screen size. From version 2.1.0 you can leave these out with **PC Parts in Stats**
 - a random id. It is new every time the game starts. You can also make a new one with **New Stats ID**
 
 **Why:** to find options that slow the game down, and to see which maps, options and versions are used most.
@@ -39,15 +40,32 @@ A report has:
 - the map, whether you were the host or a client, and how many minutes the game was running
 - menu theme and language
 - which mod options are on, and the option you reported, if you reported one
-- the last 60 lines of the mod loader's log
+- the last 60 lines of the mod loader's log. From version 2.1.0 you can leave the log out with **Put the Log in Reports**
+- from version 2.1.0, the text you typed in **Your Words**, if you typed any
+- from version 2.1.0, a random code. Only your PC and my server have it, and it is used to delete the report when you ask
 
-Before sending, the mod removes your Windows user name, PC name, user folder, Steam IDs and IP addresses from the log lines. **The log is also written to by the mod loader and by your other mods.** They could write something personal that the mod doesn't recognise, such as a player name. If you're not sure, read the log first (**Settings > Copy Log to Desktop**), or post on the Nexus Bugs tab instead.
+From version 2.1.0 you can also leave the options out with **Options in Reports & Stats** (this counts for stats too), and read the whole report first in **Settings > Security & Privacy > Report Preview**.
+
+Before sending, the mod removes your Windows user name, PC name, user folder, Steam IDs and IP addresses from the log lines, and from version 2.1.0 also your Steam name. It cleans the text you typed in the same way. **The log is also written to by the mod loader and by your other mods.** They could write something personal that the mod doesn't recognise, such as a player name. If you're not sure, read the log first (**Settings > Copy Log to Desktop**), or post on the Nexus Bugs tab instead.
 
 **Why:** to find and fix bugs.
 
+### Tester activity (only in preview versions)
+
+Preview versions only work for testers on my list. From 2.1.0 Preview 3, a preview sends this about 1 minute after the game starts, and then every 5 minutes:
+
+- your tester code. It is made from your Steam ID and is the same code that is on the tester list, so **I know that it is you**
+- mod version, map, how long you played on it, and whether the game was just started
+- which mod options are on, unless you switched off **Options in Reports & Stats**
+- how many items of the Test Checklist you ticked
+
+The preview shows a message about this the first time. You can switch it off with **Send Tester Activity** in **Settings > Security & Privacy > What the Mod Sends**. Normal versions never send this. It is kept apart from the performance stats, which stay anonymous.
+
+**Why:** to see which testers are active and what still needs testing.
+
 ### Votes and ratings (only when you send one)
 
-These have the mod version, the question and your answer or answers. From version 2.0.5 a poll can also open as a small window when a map loads. Nothing is sent until you press **Vote** in it, and **Dismiss** closes it without sending anything.
+These have the mod version, the question and your answer or answers. From version 2.0.5 a poll can also open as a small window when a map loads. Nothing is sent until you press **Vote** in it, and **Dismiss** closes it without sending anything. From version 2.1.0 you can switch votes, ratings and this window off with **Votes & Ratings**.
 
 **Why:** to decide what to work on next.
 
@@ -66,8 +84,9 @@ Your IP address and the hash are not passed on to Discord. I don't use them to f
 ## Where the data goes and how long it stays
 
 - **Performance stats** are stored in a Cloudflare database for up to about 3 days. Once an hour, a summary and a list of the reports from that hour are posted to a private Discord channel.
+- **Tester activity** is stored in the same Cloudflare database with your tester code, and is deleted after 90 days. It is not posted to Discord. Only I can see it, in my own app. **Delete My Reports** doesn't delete it, so write to me if you want it removed sooner.
 - **Daily totals** are made from the performance stats, for example how many game sessions there were and how long each map was played. They have no random ids and no IP hashes. Cloudflare keeps them until I delete them, and daily, weekly and monthly summaries are posted to the private Discord channel. The number of bug reports, votes and ratings per day is counted too.
-- **Bug reports** are posted to the private Discord channel. They are not stored on Cloudflare.
+- **Bug reports** are posted to the private Discord channel. They are not stored on Cloudflare. For reports from version 2.1.0 and newer, Cloudflare keeps the random code and the number of the Discord message for 90 days, so the report can be deleted when you ask.
 - **Votes** are added to the totals of the poll. Cloudflare keeps only the totals, without IP addresses, until 180 days after the last vote in that poll. The totals are posted to the private Discord channel, and the mod shows them to you after you vote.
 - **Ratings** are posted to the private Discord channel. Cloudflare keeps the totals, without IP addresses, until 180 days after the last rating with that number of stars.
 - **Messages in Discord** stay until I delete them. I delete them when I no longer need them to fix bugs or improve the mod.
@@ -81,6 +100,7 @@ These companies handle data under their own privacy policies. Their servers can 
 - **Cloudflare** receives and stores the reports: https://www.cloudflare.com/privacypolicy/
 - **Discord** is where I read them: https://discord.com/privacy
 - **GitHub**: when the game starts, and every few minutes after, the mod downloads small text files from GitHub (the oldest version that still works, the list of official builds, news and settings). The mod sends no information about you with this, but GitHub sees your IP address: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+- **jsDelivr**: from version 2.1.0, the mod downloads the same small text files from jsDelivr when GitHub can't be reached. The mod sends no information about you with this, but jsDelivr sees your IP address: https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net
 - **Steam**: the lobby features below use Steam: https://store.steampowered.com/privacy_agreement/
 - **Nexus Mods**: links in the menu open the mod's page in your browser: https://help.nexusmods.com/article/20-privacy-policy
 
@@ -91,11 +111,14 @@ Some lobby features share data with the other players through the Steam lobby. S
 - the waypoint you place, if **Share My Waypoint** is on (it is on by default)
 - if you're the host: your welcome message, host notes, blocked categories and co-op challenge
 - if you're the host and move your teammates: the place on the map they are moved to
+- if you're the host and use **Only Trusted Friends** (from version 2.1.0): the Steam IDs of the friends on your list
 - if you're the host and kick someone with a reason: the reason and that player's Steam ID
 
 ## What stays on your PC
 
-The mod saves files in the game folder, in "Operator Trainer" folders in your Documents, Pictures and local app data, and on your desktop when you copy a log or settings code there. They hold your settings, statistics, screenshots, reports and notes. If you use them, the ban list, mute list, whitelist and player notes also hold the names or Steam IDs of other players. The mod doesn't send these files to me. You can delete them at any time.
+The mod saves files in the game folder, in "Operator Trainer" folders in your Documents, Pictures and local app data, and on your desktop when you copy a log or settings code there. They hold your settings, statistics, screenshots, reports and notes. If you use them, the ban list, mute list, whitelist, trusted friends list and player notes also hold the names or Steam IDs of other players. The mod doesn't send these files to me. You can delete them at any time.
+
+From version 2.1.0 the mod also keeps, only on your PC, a count of the reports it sent and how big they were, the random codes of your last 20 bug reports for up to 90 days, and the random ids of your stats for a few days. **Delete My Reports** uses these.
 
 The mod reads your PC name, Windows user name and Windows machine id to make a code that shows its saved version check belongs to this PC. The code can't be turned back into those names. It stays on your PC.
 
@@ -103,13 +126,14 @@ If you copy a log, crash files or a settings code and share it yourself, check i
 
 ## Testers and blocked players
 
-The settings file on GitHub can have the Steam IDs of testers and of players who are blocked from using the mod. **That file is public.** I only add a tester's Steam ID after they agree. The mod compares the list with your Steam ID on your own PC. It doesn't send your Steam ID to me.
+The settings file on GitHub can have the Steam IDs of testers and of players who are blocked from using the mod. **That file is public.** I only add a tester's Steam ID after they agree. The mod compares the list with your Steam ID on your own PC. It doesn't send your Steam ID to me. Preview versions send your tester code, see **Tester activity** above.
 
 ## Legal reasons for using the data
 
 If the GDPR or a similar law applies to you, my legal reasons are:
 
 - **Bug reports, votes and ratings:** your consent, which you give by pressing the button.
+- **Tester activity:** my legitimate interest in seeing what was tested. You can object at any time by turning it off.
 - **Performance stats:** my legitimate interest in finding performance problems. You can object at any time by turning the stats off.
 - **IP address checks and the blocked players list:** my legitimate interest in stopping spam and abuse.
 
@@ -117,7 +141,9 @@ If the GDPR or a similar law applies to you, my legal reasons are:
 
 Depending on where you live, you can ask to see, correct or delete your data, ask for a copy, limit or object to its use, and take back your consent. You can also complain to the data protection authority in your country.
 
-Reports don't say who you are, so I usually can't tell which ones are yours. To help me find a bug report, tell me the date, time and time zone, the mod version and the map.
+From version 2.1.0 you can press **Delete My Reports** in **Settings > Security & Privacy > What the Mod Sends**. It deletes your last 20 bug reports from the last 90 days, and the stats from this PC that are still in the database. It can't take your data out of the daily totals or out of the hourly summaries that were already posted to Discord. Write to me if you want those summaries removed too.
+
+For older versions and older reports: reports don't say who you are, so I usually can't tell which ones are yours. To help me find a bug report, tell me the date, time and time zone, the mod version and the map.
 
 You don't have to send anything. The mod works the same with stats and bug reports off.
 
