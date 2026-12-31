@@ -1,6 +1,6 @@
 # TAC-OS Privacy Policy
 
-Last updated: 29 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
+Last updated: 31 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
 
 TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one person, WindowsExpert ("I", "me"), who decides what data the mod sends and why. The mod is not made or endorsed by Vector Interactive.
 
@@ -8,7 +8,7 @@ TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one per
 
 - The mod has no accounts, no ads and no tracking for advertising. I don't sell data.
 - **Performance stats** are on by default. You can turn them off in **Settings > Help & Bugs > Send Performance Stats**.
-- From version 2.1.0, **Settings > Security & Privacy > What the Mod Sends** has a switch for each thing the mod may send, a counter of what was sent, and **Delete My Reports**.
+- From version 2.1.0, **Settings > Security & Privacy > What the Mod Sends** has a switch for each thing the mod may send, a counter of what was sent, and **Delete My Reports**. **Offline Session** sends nothing until the next start, and **Ask Before Sending** makes the mod ask you first.
 - **Bug reports**, **votes** and **ratings** are only sent when you press the button.
 - The mod doesn't add your name, email, Steam name or Steam ID to anything it sends to me.
 - Like every internet connection, a request shows your IP address to the server that receives it. Below you can read what happens to it.
@@ -81,6 +81,8 @@ Reports go to a small server program I run on Cloudflare. It uses your IP addres
 
 Your IP address and the hash are not passed on to Discord. I don't use them to find out who you are.
 
+The server also counts how many reports it refused each day, for example because they were broken or too many. These are only numbers, without IP addresses, and are deleted after 90 days.
+
 ## Where the data goes and how long it stays
 
 - **Performance stats** are stored in a Cloudflare database for up to about 3 days. Once an hour, a summary and a list of the reports from that hour are posted to a private Discord channel.
@@ -112,6 +114,8 @@ Some lobby features share data with the other players through the Steam lobby. S
 - if you're the host: your welcome message, host notes, blocked categories and co-op challenge
 - if you're the host and move your teammates: the place on the map they are moved to
 - if you're the host and use **Only Trusted Friends** (from version 2.1.0): the Steam IDs of the friends on your list
+- if you're the host and use **Friend Permissions** (from version 2.1.0): the Steam IDs of those friends who are in the lobby, and what you let them use
+- if you're the host and switch on **Show My Options to Friends** (from version 2.1.0, off by default): which mod options you have on
 - if you're the host and kick someone with a reason: the reason and that player's Steam ID
 
 ## What stays on your PC
@@ -120,13 +124,15 @@ The mod saves files in the game folder, in "Operator Trainer" folders in your Do
 
 From version 2.1.0 the mod also keeps, only on your PC, a count of the reports it sent and how big they were, the random codes of your last 20 bug reports for up to 90 days, and the random ids of your stats for a few days. **Delete My Reports** uses these.
 
+It also keeps, only on your PC, your last 20 starts, who you kicked from your lobbies (name, time and reason), the list of your other mods and loader files to see changes, the key that signs your settings codes, and a scrambled form of your menu PIN. **Data on This PC** deletes your records, and **Self-Cleaning History** can delete old ones by itself. **Download Checker** only looks at TAC-OS files in your Downloads folder, when you press the button. Nothing of this is sent to me.
+
 The mod reads your PC name, Windows user name and Windows machine id to make a code that shows its saved version check belongs to this PC. The code can't be turned back into those names. It stays on your PC.
 
-If you copy a log, crash files or a settings code and share it yourself, check it first. These copies can have your user name in them, and are not cleaned like a bug report.
+If you copy a log, crash files or a settings code and share it yourself, check it first. These copies can have your user name in them. From version 2.1.0, **Clean Logs** takes names, Steam IDs and IP addresses out of the logs you copy. Crash dumps can't be cleaned. A settings code you sign shows the name you chose in **My Name in Codes** and your maker code.
 
 ## Testers and blocked players
 
-The settings file on GitHub can have the Steam IDs of testers and of players who are blocked from using the mod. **That file is public.** I only add a tester's Steam ID after they agree. The mod compares the list with your Steam ID on your own PC. It doesn't send your Steam ID to me. Preview versions send your tester code, see **Tester activity** above.
+The settings file on GitHub can have the Steam IDs of testers and of players who are blocked from using the mod, or codes made from those Steam IDs. **That file is public.** I only add a tester's Steam ID after they agree. The mod compares the list with your Steam ID on your own PC. It doesn't send your Steam ID to me. Preview versions send your tester code, see **Tester activity** above.
 
 ## Legal reasons for using the data
 
