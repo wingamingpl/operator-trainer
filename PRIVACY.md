@@ -124,11 +124,11 @@ The mod saves files in the game folder, in "Operator Trainer" folders in your Do
 
 From version 2.1.0 the mod also keeps, only on your PC, a count of the reports it sent and how big they were, the random codes of your last 20 bug reports for up to 90 days, and the random ids of your stats for a few days. **Delete My Reports** uses these.
 
-It also keeps, only on your PC, your last 20 starts, who you kicked from your lobbies (name, time and reason), the list of your other mods and loader files to see changes, the key that signs your settings codes, and a scrambled form of your menu PIN. **Data on This PC** deletes your records, and **Self-Cleaning History** can delete old ones by itself. **Download Checker** only looks at TAC-OS files in your Downloads folder, when you press the button. Nothing of this is sent to me.
+It also keeps, only on your PC, your last 20 starts, who you kicked from your lobbies (name, time and reason), and the list of your other mods and loader files to see changes. **Data on This PC** deletes your records, and **Self-Cleaning History** can delete old ones by itself. **Download Checker** only looks at TAC-OS files in your Downloads folder, when you press the button. Nothing of this is sent to me.
 
 The mod reads your PC name, Windows user name and Windows machine id to make a code that shows its saved version check belongs to this PC. The code can't be turned back into those names. It stays on your PC.
 
-If you copy a log, crash files or a settings code and share it yourself, check it first. These copies can have your user name in them. From version 2.1.0, **Clean Logs** takes names, Steam IDs and IP addresses out of the logs you copy. Crash dumps can't be cleaned. A settings code you sign shows the name you chose in **My Name in Codes** and your maker code.
+If you copy a log, crash files or a settings code and share it yourself, check it first. These copies can have your user name in them. From version 2.1.0, **Clean Logs** takes names, Steam IDs and IP addresses out of the logs you copy. Crash dumps can't be cleaned. From the same version, settings codes leave out your notes, player names and ban list.
 
 ## Testers and blocked players
 
