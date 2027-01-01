@@ -1,6 +1,6 @@
 # TAC-OS Privacy Policy
 
-Last updated: 31 December 2026. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
+Last updated: 1 January 2027. Applies to TAC-OS Operator Trainer 2.0.0 and newer.
 
 TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one person, WindowsExpert ("I", "me"), who decides what data the mod sends and why. The mod is not made or endorsed by Vector Interactive.
 
@@ -9,7 +9,7 @@ TAC-OS ("the mod") is a free, unofficial mod for OPERATOR. It is made by one per
 - The mod has no accounts, no ads and no tracking for advertising. I don't sell data.
 - **Performance stats** are on by default. You can turn them off in **Settings > Help & Bugs > Send Performance Stats**.
 - From version 2.1.0, **Settings > Security & Privacy > What the Mod Sends** has a switch for each thing the mod may send, a counter of what was sent, and **Delete My Reports**. **Offline Session** sends nothing until the next start, and **Ask Before Sending** makes the mod ask you first.
-- **Bug reports**, **votes** and **ratings** are only sent when you press the button.
+- **Bug reports**, **votes**, **ratings** and **typed answers** are only sent when you press the button.
 - The mod doesn't add your name, email, Steam name or Steam ID to anything it sends to me.
 - Like every internet connection, a request shows your IP address to the server that receives it. Below you can read what happens to it.
 
@@ -69,6 +69,14 @@ These have the mod version, the question and your answer or answers. From versio
 
 **Why:** to decide what to work on next.
 
+### Typed answers (only when you send one)
+
+From version 2.1.5 I can ask a question that you answer in your own words. It can open as a small window when a map loads, and it is also in **News > Community Board**. An answer has the mod version, the question and the text you typed, up to 300 characters.
+
+Nothing is sent until you press **Send** or Enter after you typed something, and **Dismiss** closes the window without sending anything. Before sending, the mod cleans the text in the same way as the text in a bug report. It can't recognise everything, so **don't write your name or anything private in an answer**. You can switch questions off with **Votes & Ratings**.
+
+**Why:** to hear what players think and decide what to work on next.
+
 ## Your IP address
 
 Reports go to a small server program I run on Cloudflare. It uses your IP address only to stop spam and fake reports:
@@ -77,7 +85,7 @@ Reports go to a small server program I run on Cloudflare. It uses your IP addres
 |---|---|---|
 | Bug report | your IP address | 5 minutes |
 | Performance stats | a shortened hash (scrambled code) made from your IP address and the date | up to about 3 days |
-| Vote or rating | the same kind of hash | about 24 hours |
+| Vote, rating or typed answer | the same kind of hash | about 24 hours |
 
 Your IP address and the hash are not passed on to Discord. I don't use them to find out who you are.
 
@@ -91,6 +99,7 @@ The server also counts how many reports it refused each day, for example because
 - **Bug reports** are posted to the private Discord channel. They are not stored on Cloudflare. For reports from version 2.1.0 and newer, Cloudflare keeps the random code and the number of the Discord message for 90 days, so the report can be deleted when you ask.
 - **Votes** are added to the totals of the poll. Cloudflare keeps only the totals, without IP addresses, until 180 days after the last vote in that poll. The totals are posted to the private Discord channel, and the mod shows them to you after you vote.
 - **Ratings** are posted to the private Discord channel. Cloudflare keeps the totals, without IP addresses, until 180 days after the last rating with that number of stars.
+- **Typed answers** are stored in the Cloudflare database with the question, the mod version and the day, without your IP address or its hash, and are deleted after 180 days. They are also posted to the private Discord channel. Because they are anonymous, **Delete My Reports** can't find yours. Write to me with the text of the answer if you want it removed.
 - **Messages in Discord** stay until I delete them. I delete them when I no longer need them to fix bugs or improve the mod.
 
 Only I, and people who help me develop the mod, can see the Discord channel.
@@ -138,7 +147,7 @@ The settings file on GitHub can have the Steam IDs of testers and of players who
 
 If the GDPR or a similar law applies to you, my legal reasons are:
 
-- **Bug reports, votes and ratings:** your consent, which you give by pressing the button.
+- **Bug reports, votes, ratings and typed answers:** your consent, which you give by pressing the button.
 - **Tester activity:** my legitimate interest in seeing what was tested. You can object at any time by turning it off.
 - **Performance stats:** my legitimate interest in finding performance problems. You can object at any time by turning the stats off.
 - **IP address checks and the blocked players list:** my legitimate interest in stopping spam and abuse.
